@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  rag-system:
+    build: .
+    container_name: medical_rag_system
+    ports:
+      - "8501:8501"
+    volumes:
+      # 挂载数据目录，以便你可以修改 processed_data.json
+      - ./data:/app/data
+      # 挂载模型缓存目录，避免每次重启都重新下载
+      - ./model_cache:/root/.cache/modelscope
+      - ./hf_cache:/root/.cache/huggingface
+      - ./Datasets:/app/Datasets
+      # 持久化 Milvus 数据 (可选，如果不挂载，重启后索引会丢失但会自动重建)
+      # - ./milvus_data:/app/milvus_data
+    environment:
+      - HF_ENDPOINT=https://hf-mirror.com
+    restart: unless-stopped

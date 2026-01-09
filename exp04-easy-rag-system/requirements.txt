@@ -1,0 +1,10 @@
+streamlit
+pymilvus
+milvus-lite
+modelscope
+sentence-transformers
+transformers
+torch
+accelerate
+graphviz
+pyvis

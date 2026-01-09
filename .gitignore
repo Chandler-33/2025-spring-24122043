@@ -1,0 +1,43 @@
+# --- 机器学习/深度学习模型与缓存 ---
+**/hf_cache/
+**/model_cache/
+**/nltk_data/
+**/.cache/
+**/cache/
+*.pickle
+*.pkl
+*.bin
+*.pt
+*.pth
+*.onnx
+*.h5
+*.model
+*.npy
+*.ot
+*.msc
+*.parquet
+*.sqlite3
+*.pdf
+
+# --- 临时数据与日志 ---
+*.log
+**/__pycache__/
+.ipynb_checkpoints/
+exp01-data-preprocessing/*.csv
+exp02-sentiment-classificationn/dataset/*.csv
+exp03-medical-knowledge-graph/data/
+exp04-easy-rag-system/Datasets/
+exp04-easy-rag-system/chroma_db/
+
+# --- 编辑器与系统文件 ---
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# --- 虚拟环境 ---
+venv/
+.venv/
+.venv_*/
+env/
